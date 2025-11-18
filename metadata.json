@@ -1,0 +1,8 @@
+{
+  "name": "ClearviewAI Platform",
+  "description": "Next-gen Interview Intelligence. Real-time behavioral analysis, gaze tracking, and anti-cheating detection.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
